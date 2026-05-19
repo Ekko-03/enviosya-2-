@@ -1,0 +1,13 @@
+package com.envios_ya.cl.repartidores;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class RepartidoresApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
